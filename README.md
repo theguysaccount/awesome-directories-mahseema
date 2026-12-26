@@ -26,6 +26,7 @@ AI Directories
 - [FutureTools](https://www.futuretools.io/) - Collects & Organizes All The Best AI Tools So YOU Too Can Become Superhuman!
 - [Grabon AI Directory](https://www.grabon.in/indulge/ai-tools/) - The World’s Best & Largest Directory Of AI Tools
 - [Insidr AI Directory](https://www.insidr.ai/ai-tools/) - AI Tools Directory
+- [MCPMails Open Directory](https://mcpmails.com/directory) - Free open directory of 470+ MCP servers, Agent Skills (SKILL.md), plugins, and HTTP x402 APIs
 - [OpenTools](https://opentools.ai/) - Chat with our GPT to find the right AI tool for you
 - [OpenFuture AI](https://openfuture.ai/) - Largest Tools Directory, Fastest Update, The Most Accurate Database
 - [PoweredbyAI](https://poweredbyai.app) - AI TOOLS & PROMPTS!
